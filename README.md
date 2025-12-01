@@ -1,4 +1,4 @@
-# App_Name: sequence_it
+# App Name: sequence_it
 
 Date: Mon, Dec 1, 2025
 Author: Virosh
