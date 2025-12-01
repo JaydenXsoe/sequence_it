@@ -1,0 +1,206 @@
+   0.011257542s  INFO prepare_target{force=false package_id=sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it) target="sequence_it"}: cargo::core::compiler::fingerprint: fingerprint error for sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("sequence_it", ["lib"], "/Users/kobra/Dev/Mem_Games/sequence_it/src/lib.rs", Edition2024) }
+   0.011271417s  INFO prepare_target{force=false package_id=sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it) target="sequence_it"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kobra/Dev/Mem_Games/sequence_it/target/debug/.fingerprint/sequence_it-b2dee366e7548ea7/lib-sequence_it`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.025450167s  INFO prepare_target{force=false package_id=chrono v0.4.42 target="chrono"}: cargo::core::compiler::fingerprint: fingerprint error for chrono v0.4.42/Check { test: false }/TargetInner { ..: lib_target("chrono", ["lib"], "/Users/kobra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/chrono-0.4.42/src/lib.rs", Edition2021) }
+   0.025459708s  INFO prepare_target{force=false package_id=chrono v0.4.42 target="chrono"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kobra/Dev/Mem_Games/sequence_it/target/debug/.fingerprint/chrono-927b08140516904f/lib-chrono`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+   0.025636125s  INFO prepare_target{force=false package_id=iana-time-zone v0.1.64 target="iana_time_zone"}: cargo::core::compiler::fingerprint: fingerprint error for iana-time-zone v0.1.64/Check { test: false }/TargetInner { ..: lib_target("iana_time_zone", ["lib"], "/Users/kobra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iana-time-zone-0.1.64/src/lib.rs", Edition2021) }
+   0.025640542s  INFO prepare_target{force=false package_id=iana-time-zone v0.1.64 target="iana_time_zone"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kobra/Dev/Mem_Games/sequence_it/target/debug/.fingerprint/iana-time-zone-7b2cf6d82b07a85a/lib-iana_time_zone`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: <cargo::cli::Exec>::exec
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  16: std::rt::lang_start::<()>::{closure#0}
+  17: std::rt::lang_start_internal
+  18: _main
+   0.025795458s  INFO prepare_target{force=false package_id=core-foundation-sys v0.8.7 target="core_foundation_sys"}: cargo::core::compiler::fingerprint: fingerprint error for core-foundation-sys v0.8.7/Check { test: false }/TargetInner { ..: lib_target("core_foundation_sys", ["lib"], "/Users/kobra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/core-foundation-sys-0.8.7/src/lib.rs", Edition2018) }
+   0.025799667s  INFO prepare_target{force=false package_id=core-foundation-sys v0.8.7 target="core_foundation_sys"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kobra/Dev/Mem_Games/sequence_it/target/debug/.fingerprint/core-foundation-sys-c38bcaf0ced568fe/lib-core_foundation_sys`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  10: cargo::ops::cargo_compile::compile_ws
+  11: cargo::ops::cargo_compile::compile_with_exec
+  12: cargo::ops::cargo_compile::compile
+  13: cargo::commands::check::exec
+  14: <cargo::cli::Exec>::exec
+  15: cargo::main
+  16: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  17: std::rt::lang_start::<()>::{closure#0}
+  18: std::rt::lang_start_internal
+  19: _main
+   0.025911542s  INFO prepare_target{force=false package_id=num-traits v0.2.19 target="num_traits"}: cargo::core::compiler::fingerprint: fingerprint error for num-traits v0.2.19/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("num_traits", ["lib"], "/Users/kobra/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/num-traits-0.2.19/src/lib.rs", Edition2021) }
+   0.025915250s  INFO prepare_target{force=false package_id=num-traits v0.2.19 target="num_traits"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kobra/Dev/Mem_Games/sequence_it/target/debug/.fingerprint/num-traits-9dc926d8621b1851/lib-num_traits`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: <cargo::cli::Exec>::exec
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  16: std::rt::lang_start::<()>::{closure#0}
+  17: std::rt::lang_start_internal
+  18: _main
+   0.026888208s  INFO prepare_target{force=false package_id=sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it) target="sequence_it"}: cargo::core::compiler::fingerprint: fingerprint error for sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("sequence_it", ["lib"], "/Users/kobra/Dev/Mem_Games/sequence_it/src/lib.rs", Edition2024) }
+   0.026892167s  INFO prepare_target{force=false package_id=sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it) target="sequence_it"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kobra/Dev/Mem_Games/sequence_it/target/debug/.fingerprint/sequence_it-dd8962c0f51abf28/test-lib-sequence_it`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.027072875s  INFO prepare_target{force=false package_id=sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it) target="sequence_it"}: cargo::core::compiler::fingerprint: fingerprint error for sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it)/Check { test: false }/TargetInner { name: "sequence_it", doc: true, ..: with_path("/Users/kobra/Dev/Mem_Games/sequence_it/src/main.rs", Edition2024) }
+   0.027076750s  INFO prepare_target{force=false package_id=sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it) target="sequence_it"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kobra/Dev/Mem_Games/sequence_it/target/debug/.fingerprint/sequence_it-08b9f945de12b7d9/bin-sequence_it`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.027274208s  INFO prepare_target{force=false package_id=sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it) target="sequence_it"}: cargo::core::compiler::fingerprint: fingerprint error for sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it)/Check { test: true }/TargetInner { name: "sequence_it", doc: true, ..: with_path("/Users/kobra/Dev/Mem_Games/sequence_it/src/main.rs", Edition2024) }
+   0.027277583s  INFO prepare_target{force=false package_id=sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it) target="sequence_it"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/kobra/Dev/Mem_Games/sequence_it/target/debug/.fingerprint/sequence_it-83b0c2520bb22cbc/test-bin-sequence_it`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+    Checking core-foundation-sys v0.8.7
+    Checking num-traits v0.2.19
+    Checking iana-time-zone v0.1.64
+    Checking chrono v0.4.42
+    Checking sequence_it v0.1.0 (/Users/kobra/Dev/Mem_Games/sequence_it)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.58s
